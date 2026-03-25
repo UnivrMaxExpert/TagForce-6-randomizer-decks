@@ -30,7 +30,3 @@ Cerca il link nella sezione "Environments" o "Deployments" qui a destra per apri
 3. Fai doppio clic sul file per aprirlo con Chrome, Firefox, Safari o il tuo browser preferito.
 4. Vai nella sezione **Database Mazzi**, spunta quelli che vuoi inserire nella sfida.
 5. Vai nella sezione **Gira la Roulette** e tira la leva!
-
-## 💬 Riconoscimenti
-Progetto nato per supportare la community italiana di Yu-Gi-Oh! e Master Duel (un saluto speciale a content creator come **NFire** e **Fierik** se mai finiranno a girare questa ruota in live!). 
-Che il Cuore delle Carte (o meglio, dei Dati Corrotti) sia con voi!
